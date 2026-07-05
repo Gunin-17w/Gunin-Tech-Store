@@ -1,0 +1,160 @@
+body {
+  font-family: Inter, Arial, sans-serif;
+  padding-top: 56px;
+  background-color: #f7f8fc;
+  color: #222;
+}
+
+.hero {
+  background: linear-gradient(135deg, #192168, #af1e2d);
+  color: white;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-weight: 800;
+  font-size: 3rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin: 20px auto;
+  max-width: 700px;
+}
+
+.deal-text {
+  font-weight: 700;
+  color: #fff3cd;
+}
+
+.section-title {
+  color: #192168;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter-box,
+.product-card,
+.cart-box,
+.checkout-box {
+  background: white;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+.filter-box h5 {
+  color: #192168;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.filter-box label,
+.checkout-box label {
+  font-weight: 700;
+  color: #192168;
+  margin-bottom: 6px;
+}
+
+.product-card {
+  height: 100%;
+  border-bottom: 5px solid #192168;
+  transition: 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-icon {
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+}
+
+.product-card h5 {
+  color: #192168;
+  font-weight: 800;
+}
+
+.product-card strong {
+  color: #af1e2d;
+  font-size: 1.2rem;
+}
+
+.cart-section,
+.survey-section {
+  background-color: white;
+}
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 15px;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 12px 0;
+}
+
+.stepper {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.stepper span {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.active-step {
+  background: #192168 !important;
+  color: white;
+  border-color: #192168 !important;
+}
+
+.checkout-box {
+  max-width: 700px;
+  margin: auto;
+  border-top: 5px solid #af1e2d;
+}
+
+.confirmation-box {
+  max-width: 700px;
+  margin: auto;
+  background: #e9f7ef;
+  border-left: 6px solid #198754;
+  padding: 20px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.btn-danger {
+  background-color: #af1e2d;
+  border-color: #af1e2d;
+  font-weight: 700;
+}
+
+.btn-danger:hover {
+  background-color: #941927;
+  border-color: #941927;
+}
+
+footer {
+  border-top: 6px solid #af1e2d;
+}
+
+@media (max-width: 700px) {
+  .cart-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
